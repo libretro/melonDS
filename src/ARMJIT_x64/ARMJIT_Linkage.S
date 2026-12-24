@@ -105,6 +105,6 @@ ARM_Ret:
 
     ret
 
-#if !defined(__APPLE__) && !defined(_WIN64) && !defined(_MSC_VER)
+#ifdef __ELF__
 .section .note.GNU-stack,"",@progbits
 #endif

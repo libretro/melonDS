@@ -95,6 +95,6 @@ ARM_RestoreContext:
 
     br x18
 
-#if !defined(__APPLE__) && !defined(__WIN32__)
+#ifdef __ELF__
 .section .note.GNU-stack,"",@progbits
 #endif
